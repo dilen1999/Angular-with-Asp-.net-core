@@ -1,0 +1,15 @@
+<p>dashboard works!</p>
+<H2>Dashboard</H2>
+<table>
+    <tr>
+        <th>ID</th>
+        <th>Title</th>
+        <th>Amount</th>
+        <th>Date</th>
+        <th>Type</th>
+    </tr>
+    <tr *ngFor="let transaction of transactions">
+        <td>{{transaction.transactionId}}</td>
+        <td>{{transaction.title}}</td>
+        <td>{{transaction.amount}}</td>
+    </tr>
